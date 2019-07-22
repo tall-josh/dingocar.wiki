@@ -10,13 +10,13 @@ In order to keep the training data organized and in the same format so we call c
 
 ```json
 {
-  "count": -1,
-  "date": "SET AUTOMTICALLY",
-  "tape": "thick green",
-  "floor" : "timber",
-  "location": "Buckingham Palace",
+  "count"       : -1,
+  "date"        : "SET AUTOMTICALLY",
+  "tape"        : "thick green",
+  "floor"       : "timber",
+  "location"    : "Buckingham Palace",
   "centre line" : false,
-  "lane width" : "40cm"
+  "lane width"  : "40cm"
 }
 ```
 
