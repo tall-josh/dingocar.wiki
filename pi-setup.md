@@ -10,7 +10,6 @@ cd Python-3.6.5
 ./configure
 make
 sudo make altinstall
-```
 
 # Enter...and...agree
 
@@ -50,6 +49,6 @@ sha256sum tensorflow-1.14.0-cp35...whl
 # Check the value is the same as the 'Expected' value in your error message
 pip install tensorflow-1.14.0-cp36...whl
 #############
-
 ```
+
 **If all else fails you can look here for Py Wheels**: https://www.piwheels.org/simple/tensorflow
