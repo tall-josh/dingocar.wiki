@@ -14,3 +14,16 @@ conda install python=3.6
 ```
 
 2.
+
+```
+cd ~
+sudo apt-get remove python-pip python3-pip
+wget https://bootstrap.pypa.io/get-pip.py
+python3 get-pip.py
+python3 -m venv dingo
+source ~/dingo/bin/activate
+pip install -e.[pi]     # This can takea while because it 
+                        # needs to build pandas from source
+                        # It took +1h for me :-(
+pip install tensorflow==1.14
+```
