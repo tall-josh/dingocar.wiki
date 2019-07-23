@@ -47,3 +47,4 @@ pip install tensorflow-1.14.0-cp36...whl
 #############
 
 ```
+**If all else fails you can look here for Py Wheels**: https://www.piwheels.org/simple/tensorflow
