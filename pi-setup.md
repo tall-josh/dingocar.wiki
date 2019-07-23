@@ -26,4 +26,24 @@ pip install -e.[pi]     # This can takea while because it
                         # needs to build pandas from source
                         # It took +1h for me :-(
 pip install tensorflow==1.14
+
+#### ONLY DO THIS IF:
+# This fails with an error that looks something like:
+# ERROR: THESE PACKAGES DO NOT MATCH THE HASHES FROM THE REQUIREMENTS FILE. If you have updated the
+# package versions, please update the hashes. Otherwise, examine the package contents carefully;
+# someone may have tampered with them.
+#    tensorflow==1.14 from https://www.piwheels.org/simple/tensorflow/tensorflow-1.14.0-cp36-none-
+# linux_armv7l.whl#sha256=cba22b6d9a3e7a92c07e142bd5256c9773fd20c18090cb1d222357d3b3028655:
+#        Expected sha256 cba22b6d9a3e7a92c07e142bd5256c9773fd20c18090cb1d222357d3b3028655
+#             Got        834096becb11b6ce2afa66dd79016febde4d3d99a2c8e5f080dc392d6d88d4c9
+
+# Try this using the https link (including the sha)
+wget the https://...#sha256=...
+
+ls    # To get the name of the file you just downloaded 'tensorflow-1.14.0-cp35...whl'
+sha256sum tensorflow-1.14.0-cp35...whl
+# Check the value is the same as the 'Expected' value in your error message
+pip install tensorflow-1.14.0-cp36...whl
+#############
+
 ```
