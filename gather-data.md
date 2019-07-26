@@ -40,7 +40,7 @@ What would you like to do with this data?
   - Attempt to `rsync` the data back to your primary computer for training. (more info [here](setting-up-rsync))
   - the final file structure should look like:
 ```
-ls data/sample_tub
+$: ls data/sample_tub
 0_cam-image_array_.jpg  info.json   tub.zip
 ```
 
