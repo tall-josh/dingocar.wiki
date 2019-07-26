@@ -37,10 +37,12 @@ What would you like to do with this data?
   - copy the first image, `0_cam-image_array_.jpg`to the new directory
   - create a `.zip` of the `tub`, call it `tub.zip` and put it in the new directory
   - delete all the contents of except for `meta.json`
+  - Attempt to `rsync` the data back to your primary computer for training. (more info [here](setting-up-rsync))
 
-2. `delete will:
+2. `delete` will:
   - delete all the contents of except for `meta.json`
 
 3. will do nothing, all data will remain, untouched in tub directory
 However, when you stop gathering data
 
+Once you have enough data you're ready to [Train](train)
