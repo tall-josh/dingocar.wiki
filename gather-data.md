@@ -22,4 +22,25 @@ The `info.json` file is used to keep track of various information about each tra
 
 ## Gathering data
 
-This is exactly the same as Donkeycar [Get Driving](https://docs.donkeycar.com/guide/get_driving/)
+This is exactly the same as Donkeycar [Get Driving](https://docs.donkeycar.com/guide/get_driving/) so I'm not going to just repeat it. Dingo changes occur as soon as you kill `ctrl+c` the driving script.
+
+You will be prompted with:
+```
+What would you like to do with this data?
+(z)ip and ship, (d)elet, (l)eave me alone! : 
+```
+**Assuming you have the info.json file defined above.**
+1. `zip and ship` will (by default):
+  - make a directory at `data/Buckingham_Palace_YYYY-MM-DD_hh:mm:ss`
+  - fill the `count` and `date` fields in the `info.json`
+  - copy `info.json` to the new directory
+  - copy the first image, `0_cam-image_array_.jpg`to the new directory
+  - create a `.zip` of the `tub`, call it `tub.zip` and put it in the new directory
+  - delete all the contents of except for `meta.json`
+
+2. `delete will:
+  - delete all the contents of except for `meta.json`
+
+3. will do nothing, all data will remain, untouched in tub directory
+However, when you stop gathering data
+
