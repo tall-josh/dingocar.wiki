@@ -38,11 +38,18 @@ What would you like to do with this data?
   - create a `.zip` of the `tub`, call it `tub.zip` and put it in the new directory
   - delete all the contents of except for `meta.json`
   - Attempt to `rsync` the data back to your primary computer for training. (more info [here](setting-up-rsync))
+  - the final file structure should look like:
+```
+ls data/sample_tub
+0_cam-image_array_.jpg  info.json   tub.zip
+```
 
 2. `delete` will:
   - delete all the contents of except for `meta.json`
 
-3. will do nothing, all data will remain, untouched in tub directory
+3. `leave me alone`:
+  - will do nothing, all data will remain untouched in tub directory
+
 However, when you stop gathering data
 
 Once you have enough data you're ready to [Train](train)
